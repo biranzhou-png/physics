@@ -14,7 +14,7 @@ jobs:
           # Explicitly set the compiler to XeLaTeX
           latexmk_use_xelatex: true
       - name: Test
-        run: ls -l Release.txt
+        run: ls -l main.pdf
       - name: Release
         uses: softprops/action-gh-release@v2
         if: github.ref_type == 'tag'
