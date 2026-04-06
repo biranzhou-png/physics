@@ -12,15 +12,16 @@ jobs:
         with:
           root_file: test/main.tex
           # Explicitly set the compiler to XeLaTeX
-          latexmk_use_xelatex: true 
-
-      - name: Upload
-        uses: actions/upload-artifact@v4
-        with:
-          name: PDF
-          path: main.pdf
+          latexmk_use_xelatex: true
+      - name: Test
+        run: ls -l Release.txt
       - name: Release
         uses: softprops/action-gh-release@v2
         if: github.ref_type == 'tag'
         with:
           files: main.pdf
+      - name: Upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: PDF
+          path: main.pdf
