@@ -10,7 +10,7 @@ jobs:
       - name: Compile LaTeX document
         uses: biranzhou-png/latex-action@v3
         with:
-          root_file: main.tex
+          root_file: test/main.tex
           # Explicitly set the compiler to XeLaTeX
           latexmk_use_xelatex: true 
 
