@@ -11,8 +11,8 @@ jobs:
         uses: xu-cheng/latex-action@v4
         with:
           root_file: test/main.tex
-          # Explicitly set the compiler to XeLaTeX
-          latexmk_use_xelatex: true
+          # Explicitly set the compiler to Lualatex
+          latexmk_use_lualatex: true
       - name: Test
         run: ls -l main.pdf
       - name: Release
